@@ -1,0 +1,22 @@
+:root{
+  --bg: #dedeea;
+  --card: #dec5c5;
+  --muted: #6b7280;
+  --accent: #2563eb;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);margin:0;padding:24px}
+.app-container{max-width:720px;margin:0 auto;background:var(--card);padding:24px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+h1{margin:0 0 12px;font-size:20px}
+.todo-form{display:flex;gap:8px;margin-bottom:12px}
+.todo-form input{flex:1;padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+.todo-form button{padding:8px 12px;background:var(--accent);color:white;border:none;border-radius:6px}
+.filter{display:flex;gap:8px;margin-bottom:12px}
+.filter button{padding:6px 10px;border-radius:6px;border:1px solid #e5e7eb;background:white}
+.filter button.active{background:var(--accent);color:white;border-color:transparent}
+.todo-list{list-style:none;padding:0;margin:0}
+.todo-item{display:flex;align-items:center;justify-content:space-between;padding:8px;border-bottom:1px solid #f1f5f9}
+.todo-item .text{margin-left:8px}
+.todo-item.completed .text{text-decoration:line-through;color:var(--muted)}
+.remove{background:#ef4444;color:white;border:none;padding:6px 10px;border-radius:6px}
+.empty{color:var(--muted)}
